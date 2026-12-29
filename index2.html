@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OMAR MELEK | ZG13</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #111;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #ffcc00;
+}
+
+.logo {
+    color: #ffcc00;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+}
+
+nav a:hover {
+    color: #ffcc00;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background: radial-gradient(circle, #403300, #080808 70%);
+}
+
+.hero h1 {
+    color: #ffcc00;
+    font-size: clamp(45px, 9vw, 90px);
+    animation: show 2s ease;
+}
+
+.hero h2 {
+    margin: 15px;
+}
+
+.hero p {
+    color: #ccc;
+    max-width: 650px;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    background: #ffcc00;
+    color: black;
+    padding: 14px 25px;
+    margin-top: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    background: white;
+}
+
+section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.title {
+    color: #ffcc00;
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.about {
+    background: #111;
+}
+
+.about p {
+    color: #ccc;
+    line-height: 2;
+    max-width: 750px;
+    margin: auto;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #151515;
+    border: 1px solid #ffcc00;
+    padding: 30px;
+    border-radius: 10px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    background: #29230d;
+}
+
+.card h3 {
+    color: #ffcc00;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #bbb;
+    line-height: 1.7;
+}
+
+.socials {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.socials a {
+    padding: 20px;
+    border: 1px solid #ffcc00;
+    color: #ffcc00;
+    background: #151515;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.socials a:hover {
+    background: #ffcc00;
+    color: black;
+}
+
+.message {
+    background: linear-gradient(135deg, #29230d, #111);
+}
+
+.message p {
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #050505;
+    border-top: 1px solid #ffcc00;
+    color: #aaa;
+}
+
+@keyframes show {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width:600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav a {
+        margin: 0 5px;
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">OMAR MELEK</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#world">Universe</a>
+        <a href="#socials">Socials</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>OMAR MELEK</h1>
+    <h2>THE LEGEND OF ZG13 👑</h2>
+
+    <p>
+        More than a streamer.
+        More than a name.
+        A personality that creates unforgettable moments.
+    </p>
+
+    <a href="#about" class="btn">DISCOVER OMAR</a>
+</div>
+
+<section class="about" id="about">
+    <h2 class="title">WHO IS OMAR?</h2>
+
+    <p>
+        Omar Mallek, known as Zgougou13,
+        is a Tunisian streamer and content creator.
+        He is also known for the TrapLife roleplay universe.
+
+        This website is a special gift made with
+        respect and appreciation for his community.
+    </p>
+</section>
+
+<section id="world">
+    <h2 class="title">HIS UNIVERSE</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>STREAMING</h3>
+            <p>Lives, gaming and unforgettable moments.</p>
+        </div>
+
+        <div class="card">
+            <h3>TRAPLIFE</h3>
+            <p>A roleplay universe and a gaming community.</p>
+        </div>
+
+        <div class="card">
+            <h3>VALORANT</h3>
+            <p>Gaming and competitive moments.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="socials">
+    <h2 class="title">FOLLOW OMAR</h2>
+
+    <div class="socials">
+
+        <a href="https://www.youtube.com/@Zgougou13"
+           target="_blank">YOUTUBE</a>
+
+        <a href="https://www.instagram.com/omarmallek2/"
+           target="_blank">INSTAGRAM</a>
+
+        <a href="https://www.tiktok.com/@omarmallek69"
+           target="_blank">TIKTOK</a>
+
+        <a href="https://trapliferoleplay.com/"
+           target="_blank">TRAPLIFE</a>
+
+    </div>
+</section>
+
+<section class="message">
+    <h2 class="title">A MESSAGE FOR OMAR ❤️</h2>
+
+    <p>
+        Thank you for every moment,
+        every laugh and every memory.
+
+        This website is a small gift
+        made with respect and appreciation.
+
+        Keep going and keep shining!
+    </p>
+
+    <h2 style="color:#ffcc00; margin-top:25px;">
+        RESPECT OMAR 💛
+    </h2>
+</section>
+
+<footer>
+    MADE WITH RESPECT FOR OMAR MELEK
+    <br><br>
+    © 2026 - FAN WEBSITE
+</footer>
+
+</body>
+</html>
